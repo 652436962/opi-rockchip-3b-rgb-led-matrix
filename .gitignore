@@ -4,3 +4,6 @@
 *.so
 .envrc
 .direnv
+
+# 本地 agent 工作记录
+.workbuddy/
